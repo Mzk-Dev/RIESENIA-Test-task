@@ -34,11 +34,24 @@ body {
 
 .l-container {
     width: 100%;
-    max-width: 160rem;
+    // max-width: 160rem;
+    max-width: 1600px;
     padding: 0 var(--s-container-padding);
     margin: 0 auto;
 
     &.is-shorter {
         max-width: 132rem;
+    }
+}
+
+.l-solution__banner .l-container {
+    width: 100%;
+    // max-width: 160rem;
+    max-width: 1600px;
+    padding: 0 var(--s-container-padding);
+    margin: 0 auto;
+
+    &.is-shorter {
+        max-width: 1320px;
     }
 }
